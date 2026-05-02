@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">WinStreak</string>
+    <string name="button_motivate_label">MOTIVATE ME</string>
+    <string name="button_win_label">+ WIN</string>
+    <string name="button_reset_label">START OVER</string>
+    <string name="tagline">wins today</string>
+</resources>
